@@ -1,0 +1,22 @@
+/*============================
+ RESPONSIVE DESIGN
+ =============================*/
+@media (max-width: 800px) {
+  .menu-button{
+    display: flex;
+  }
+  .hideOnMobile{
+    display: none;
+  }
+}
+
+@media (max-width: 400px){
+  .hero-content{
+    padding-top: 20px;
+    padding-left: 50px;
+    color: white;
+  }
+  .sidebar{
+    width: 100%;
+  }
+}

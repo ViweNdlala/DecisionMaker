@@ -1,0 +1,109 @@
+/*============================
+      HERO
+ =============================*/
+ #hero{
+  background: url(../assets/field.jpg) no-repeat center / cover;
+  box-shadow: 0 0 30px 0 rgb(126, 136, 126);
+  min-height: 50vh;
+  text-align: center;
+}
+
+.hero-content{
+  /* border: 1px solid black; */
+  padding-top: 60px;
+  text-align: center;
+  align-content: center;
+  /* color: white; */
+}
+.hero-content h1,
+.hero-content p{
+  color: rgb(20, 70, 117);
+  margin-bottom: 20px;
+}
+
+.hero-content button{
+  /* margin-top: 50px; */
+  padding: 10px 50px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background: rgb(21, 67, 110);
+  font-weight: 600;
+  color: white;
+}
+
+.hero-content button:hover{
+  background: rgb(112, 166, 216);
+}
+nav{
+  background: rgb(21, 67, 110);
+  color: white;
+  box-shadow: 0 0 30px 0 rba(0, 0, 0, 0.1);
+  /* position: fixed;
+  top: 0;
+  left: 0;
+  right: 0; */
+}
+
+nav ul{
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  list-style: none;
+}
+
+nav li{
+  height: 50px;
+}
+
+nav a{
+  height: 100%;
+  padding: 0 30px;
+  text-decoration: none;
+  color: white;
+  fill: #fff;
+  display: flex;
+  align-items: center;
+}
+
+nav a:hover{
+  background: rgb(240, 238, 238);
+  color: black;
+  fill: #000000;
+}
+
+nav li:first-child{
+  margin-right: auto;
+  font-weight: 600;
+  font-size: 35px;
+}
+
+nav li:first-child:hover{
+  background: rbga(0, 0, 0, 0.1);
+}
+
+.sidebar{
+  height: 100vh;
+  width: 250px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  background: rgb(130, 145, 160);;
+  box-shadow: -10px 0 0 5px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  /* display: flex; */
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.sidebar li,
+.sidebar a{
+  width: 100%;
+}
+
+.menu-button{
+  display: none;
+}
