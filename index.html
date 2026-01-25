@@ -9,14 +9,15 @@
 
     <!-- CSS Styles -->
     <link rel="stylesheet" href="css/styles.css" type="text/css">
-    <link rel="stylesheet" href="css/hero.css">
-    <link rel="stylesheet" href="css/options.css">
-    <link rel="stylesheet" href="css/rating.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/hero.css" type="text/css">
+    <link rel="stylesheet" href="css/options.css" type="text/css">
+    <link rel="stylesheet" href="css/rating.css" type="text/css">
+    <link rel="stylesheet" href="css/choices.css" type="text/css">
+    <link rel="stylesheet" href="contact.css" type="text/css">
 
-     
-
+    <link rel="stylesheet" href="css/responsive.css">   <!--Must be at the end-->
 </head>
+
 <body>
     <!-- ============
      HERO + NAVIGATION 
@@ -90,6 +91,9 @@
 
         </div>
 
+        <!-- ===============
+            RATE OPTIONS 
+        ==================-->
         <div id="rating" class="section">
             <h2>Rate your Prioties</h2>
             
@@ -170,14 +174,49 @@
             </div>
         </div>
 
-            
-        </div>
-
+        <!-- ======================
+            BEST CHOICE
+        =========================-->
         <div id="choices" class="section">
             <h2>Your Best Choice</h2>
+            <div class="choices-table">
+                <div class="choice choice-1">
+                    <h3>Start a Side Business</h3>
+                    <p class="total-score">Total Score: 14</p>
+                    <div class="check-attribute">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                        <p>High Long Term benefit</p>
+                    </div>
+                    <div class="check-attribute">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                        <p>Medium effort</p>
+                    </div>
+                </div>
+                <div class="choice choice-2">
+                    <h3>Go Back to School</h3>
+                    <p class="total-score">Total Score: 14</p>
+                    <div class="check-attribute">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                        <p>High Long Term benefit</p>
+                    </div>
+                    <div class="check-attribute">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                        <p>Medium effort</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recommended-choice">
+                <h3>Recommended:</h3>
+                <h3>Start a Side Business</h3>
+            </div>
         </div>
+            
     </div>
 
+    <!-- ======================
+            Contact Us
+    =========================-->
     <div id="contact" class="section">
         <h2>Contact Us</h2>
         <form action="/action_page.php">

@@ -1,0 +1,53 @@
+#choices{
+    padding-left: 20px;
+    /* background: red; */
+}
+
+.choices h2{
+    background: 1px solid black;
+    margin-bottom: 20px;
+}
+.choices-table{
+    border-top: 1px solid grey;
+    border-left: 1px solid grey;
+    border-bottom: 1px solid grey;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(100px, auto));
+    grid-template-rows: auto;
+    margin-top: 30px;
+}
+
+.choice{
+    border-right: 1px solid grey;
+    text-align: center;
+    /* margin-left: 15px; */
+}
+
+.choice h3{
+    background: rgb(21, 67, 110);
+    padding: 10px 0;
+    color: white;
+}
+.choice h3,
+.total-score{
+    /* background: red; */
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.check-attribute{
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    padding-left: 20px;
+    max-width: 100%;
+}
+
+.recommended-choice{
+    background: yellow;
+    text-align: center;
+    padding: 25px 0;
+    min-width: 40%;
+    max-width: 50%;
+    margin-left: 25%;
+}
