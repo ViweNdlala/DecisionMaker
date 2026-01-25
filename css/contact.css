@@ -1,4 +1,31 @@
-#form{
-    display: grid;
-    grid-template-columns: repeat(1, minmax(auto, auto));
+#contact h2{
+    margin-bottom: 20px;
+}
+
+#contact label, #contact select{
+    font-size: 1.2rem;
+}
+
+input[type="text"], select, textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+}
+
+input[type=submit]{
+    padding: 12px 20px;
+    background: rgb(21, 67, 110);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover{
+    background: rgb(112, 166, 216);
 }
