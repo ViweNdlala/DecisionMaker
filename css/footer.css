@@ -1,0 +1,43 @@
+#footer{
+    border: 1px solid white;
+    background: rgb(21, 67, 110);
+    color: white;
+    
+}
+
+.f-top{
+    background: rgb(52, 108, 160);
+    padding: 20px;
+}
+.f-logo{
+    /* border: 3px solid white; */
+    max-width: 350px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.f-logo #vn{
+    border: 5px solid white;
+    border-radius: 50%;
+    padding: 8px 5px;
+}
+
+
+.icon-connect{
+    /* border: 1px solid green; */
+    padding: 10px 20px 10px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.icon-connect .f-icons{
+    margin-right: auto;
+    /* outline: white; */
+}
+
+.f-icons a{
+    text-decoration: none;
+    color: white;
+    font-size: 40px;
+}
