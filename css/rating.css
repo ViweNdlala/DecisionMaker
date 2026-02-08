@@ -39,15 +39,16 @@
 
 .slider-cell {
   position: relative;
+  border: 1px solid red;
 }
 
 /* Track */
 input[type="range"] {
   width: 100%;
   /* appearance: none; */
-  height: 6px;
+  height: 10px;
   background: #cbd5e1;
-  /* border-radius: 999px; */
+  border-radius: 999px;
   outline: none;
   transition: background 0.3s;
 }
@@ -70,7 +71,7 @@ input[type="range"]:active::-webkit-slider-thumb {
 /* Bubble */
 .bubble {
   position: absolute;
-  top: -5px;
+  top: 0;
   transform: translateX(-50%);
   background: #2563eb;
   color: #fff;

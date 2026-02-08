@@ -37,7 +37,9 @@ function hideSidebar(){
   optionBInput.addEventListener("input", syncOptions);
 
 
-/**Section: rate your priorities */
+/**
+ * Section: Rate your priorities 
+ */
 
 // slider cells
 document.querySelectorAll('.slider-cell').forEach(cell => {
@@ -60,3 +62,28 @@ document.querySelectorAll('.slider-cell').forEach(cell => {
   slider.addEventListener('input', updateUI);
   updateUI();
 });
+
+
+/**
+ * Section: Contact Us
+ */
+function submitEmail(event){
+  event.preventDefault();
+
+  const fnameInput = document.getElementById("fname").value;
+  const lnameInput = document.querySelector("#lname").value;
+  const continentInput = document.querySelector("#continent").value;
+  const textInput = document.querySelector("#subject").value;
+
+  const email = "viwendlala806@gmail.com";
+  const subject = `Contact Form = ${fnameInput} ${lnameInput}`;
+
+  const body = 
+  `First Name: ${fnameInput}%0D%0A` +
+  `Last Name: ${lnameInput}%0D%0A` +
+  `Continent: ${continentInput}%0D%0A%0D%0A` +
+  `Message: ${textInput}`;
+
+  window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
+  alert(textInput);
+}
