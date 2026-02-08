@@ -13,8 +13,33 @@ function hideSidebar(){
     sidebar.style.display = "none";
 }
 
+/**
+ * Section: Compare Options
+ */
 
-/**Rating */
+// get input values
+  const optionAInput = document.getElementById("option-a");
+  const optionBInput = document.getElementById("option-b");
+  const defaultA = "OptionA";
+  const defaultB = "OptionB";
+
+  // get rate table headers
+  const rateOptionA = document.getElementById("rate-option-a");
+  const rateOptionB = document.getElementById("rate-option-b");
+
+  function syncOptions(){
+    rateOptionA.textContent = optionAInput.value.trim() || defaultA;
+    rateOptionB.textContent = optionBInput.value.trim() || defaultB;
+  }
+
+  // listen for typing
+  optionAInput.addEventListener("input",syncOptions);
+  optionBInput.addEventListener("input", syncOptions);
+
+
+/**Section: rate your priorities */
+
+// slider cells
 document.querySelectorAll('.slider-cell').forEach(cell => {
   const slider = cell.querySelector('input');
   const bubble = cell.querySelector('.bubble');
