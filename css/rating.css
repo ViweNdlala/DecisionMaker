@@ -26,7 +26,7 @@
   padding: 0 16px;
 }
 
-.label {
+.label, .value {
   font-weight: 600;
   color: #475569;
 }
@@ -39,65 +39,39 @@
 
 .slider-cell {
   position: relative;
-  border: 1px solid red;
+  /* border: 1px solid red; */
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
 
 /* Track */
 input[type="range"] {
+  
+  /* remove defualt appearance */
+  -webkit-appearance: none;
+  appearance: none;
+
+  /* add custom appearance */
   width: 100%;
-  /* appearance: none; */
-  height: 10px;
+  height: 6px;
   background: #cbd5e1;
   border-radius: 999px;
   outline: none;
-  transition: background 0.3s;
 }
 
 /* Thumb */
 input[type="range"]::-webkit-slider-thumb {
+  /* remove default appearance */
+  -webkit-appearance: none;
   appearance: none;
-  width: auto;
-  height: 18px;
+
+  /* custom appearance */
+  height: 12px;
+  width: 12px;
   background: #2563eb;
   border-radius: 50%;
   cursor: pointer;
-  transition: transform 0.2s ease;
-}
-
-input[type="range"]:active::-webkit-slider-thumb {
-  transform: scale(1.2);
-}
-
-/* Bubble */
-.bubble {
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  background: #2563eb;
-  color: #fff;
-  padding: 2px 6px;
-  font-size: 10px;
-  border-radius: 999px;
-  pointer-events: none;
-  transition: left 0.15s ease;
-}
-
-/* Ticks (slots) */
-.ticks {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: space-between;
-  transform: translateY(-50%);
-  z-index: -1;
-}
-
-.ticks span {
-  width: 10px;
-  height: 10px;
-  background: #fff;
-  border: 2px solid #94a3b8;
-  border-radius: 50%;
+  transition: .2s ease-in-out;
+  box-shadow: 0 0 0 7px #d4d7dd;
 }
