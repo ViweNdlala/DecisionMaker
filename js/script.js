@@ -42,27 +42,18 @@ function hideSidebar(){
  */
 
 // slider cells
-document.querySelectorAll('.slider-cell').forEach(cell => {
-  const slider = cell.querySelector('input');
-  const bubble = cell.querySelector('.bubble');
-  const ticks = cell.querySelectorAll('.ticks span');
+document.querySelectorAll(".slider-cell").forEach(cell => {
+        const slider = cell.querySelector("input[type='range']");
+        const value = cell.querySelector(".value");
 
-  function updateUI() {
-    const value = Number(slider.value);
-    const percent = ((value - 1) / 4) * 100;
+        // Initialize value
+        value.textContent = slider.value;
 
-    bubble.textContent = value;
-    bubble.style.left = `${percent}%`;
-
-    ticks.forEach((tick, i) => {
-      tick.style.background = i + 1 === value ? '#2563eb' : '#fff';
+        // Update on move
+        slider.addEventListener("input", () => {
+            value.textContent = slider.value;
+        });
     });
-  }
-
-  slider.addEventListener('input', updateUI);
-  updateUI();
-});
-
 
 /**
  * Section: Contact Us
@@ -85,5 +76,4 @@ function submitEmail(event){
   `Message: ${textInput}`;
 
   window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
-  alert(textInput);
 }
