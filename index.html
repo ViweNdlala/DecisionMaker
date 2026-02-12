@@ -110,12 +110,16 @@
                 <div class="row">
                     <div class="cell label">Importance</div>
                     <div class="cell slider-cell">
-                        <input type="range" id="range" min="0" max="5" step="1" value="0">
+                        <input type="range" id="range" min="0" max="5" step="1" value="0"
+                            data-option="A"
+                            data-criterion="importance">
                         <div class="value">0</div>
                     </div>
 
                     <div class="cell slider-cell">
-                        <input type="range" id="range" min="0" max="5" step="1" value="0">
+                        <input type="range" id="range" min="0" max="5" step="1" value="0"
+                            data-option="B"
+                            data-criterion="importance">
                         <div class="value">0</div>
                     </div>
 
@@ -125,12 +129,16 @@
                 <div class="row">
                     <div class="cell label">Urgency</div>
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="A"
+                            data-criterion="urgency">
                         <div class="value">0</div>
                     </div>
 
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="B"
+                            data-criterion="urgency">
                         <div class="value">0</div>
                     </div>
                 </div>
@@ -138,12 +146,16 @@
                 <div class="row">
                     <div class="cell label">Effort Required</div>
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="A"
+                            data-criterion="effort">
                         <div class="value">0</div>
                     </div>
 
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="B"
+                            data-criterion="effort">
                         <div class="value">0</div>
                     </div>
                 </div>
@@ -151,12 +163,16 @@
                 <div class="row">
                     <div class="cell label">Long-Term Benefit</div>
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="A"
+                            data-criterion="longTerm">
                         <div class="value">0</div>
                     </div>
 
                     <div class="cell slider-cell">
-                    <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                    <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                        data-option="B"
+                        data-criterion="longTerm">
                     <div class="value">0</div>
                     </div>
                 </div>
@@ -164,12 +180,17 @@
                 <div class="row">
                     <div class="cell label">Stress Level</div>
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="A"
+                            data-criterion="stress">
                         <div class="value">0</div>
+
                     </div>
 
                     <div class="cell slider-cell">
-                        <input type="range" id="range"  min="0" max="5" step="1" value="0">
+                        <input type="range" id="range"  min="0" max="5" step="1" value="0"
+                            data-option="B"
+                            data-criterion="stress">
                         <div class="value">0</div>
                     </div>
                 </div>
@@ -183,8 +204,8 @@
             <h2>Your Best Choice</h2>
             <div class="choices-table">
                 <div class="choice choice-1">
-                    <h3>Start a Side Business</h3>
-                    <p class="total-score">Total Score: 14</p>
+                    <h3 class="bchoice-1">Option A</h3>
+                    <p class="total-score-a">Total Score: 14</p>
                     <div class="check-attribute">
                         <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
                         <p>High Long Term benefit</p>
@@ -195,8 +216,8 @@
                     </div>
                 </div>
                 <div class="choice choice-2">
-                    <h3>Go Back to School</h3>
-                    <p class="total-score">Total Score: 14</p>
+                    <h3 class="bchoice-2">Option B</h3>
+                    <p class="total-score-b">Total Score: 14</p>
                     <div class="check-attribute">
                         <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
                         <p>High Long Term benefit</p>
@@ -209,8 +230,7 @@
             </div>
 
             <div class="recommended-choice">
-                <h3>Recommended:</h3>
-                <h3>Start a Side Business</h3>
+                <p>Recommended choice: <strong id="recommendation">—</strong></p>
             </div>
         </div>
             

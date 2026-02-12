@@ -27,9 +27,15 @@ function hideSidebar(){
   const rateOptionA = document.getElementById("rate-option-a");
   const rateOptionB = document.getElementById("rate-option-b");
 
+  // get best choice header
+  const bestOptionA = document.querySelector(".bchoice-1");
+  const bestOptionB = document.querySelector(".bchoice-2");
+
   function syncOptions(){
     rateOptionA.textContent = optionAInput.value.trim() || defaultA;
     rateOptionB.textContent = optionBInput.value.trim() || defaultB;
+    bestOptionA.textContent = optionAInput.value.trim() || defaultA;
+    bestOptionB.textContent = optionBInput.value.trim() || defaultB;
   }
 
   // listen for typing
@@ -41,19 +47,137 @@ function hideSidebar(){
  * Section: Rate your priorities 
  */
 
-// slider cells
-document.querySelectorAll(".slider-cell").forEach(cell => {
-        const slider = cell.querySelector("input[type='range']");
-        const value = cell.querySelector(".value");
+// updateSliderProgress: show slider ++++++++++++++++++++++++++++++++++++++++
+function updateSliderProgress(slider){
+  let min = slider.min;
+  let max= slider.max;
+  let value = slider.value;
+  let percentage = ((value-min) / (max-min)) *100;
 
-        // Initialize value
-        value.textContent = slider.value;
+  slider.style.background =
+    "linear-gradient(to right, #4c66af " +
+    percentage +
+    "%, #ddd " +
+    percentage +
+    "%)";
 
-        // Update on move
-        slider.addEventListener("input", () => {
-            value.textContent = slider.value;
-        });
-    });
+}
+
+const sliderCells = document.querySelectorAll(".slider-cell");
+const recommendationEl = document.querySelector("#recommendation");
+// const rateOptionA = document.querySelector("#rate-option-a");
+// const rateOptionB = document.querySelector("#rate-option-b");
+
+// Store values properly
+let options = {
+  optionA: {
+    importance: 0,
+    urgency: 0,
+    longTerm: 0,
+    effort: 0,
+    stress: 0
+  },
+  optionB: {
+    importance: 0,
+    urgency: 0,
+    longTerm: 0,
+    effort: 0,
+    stress: 0
+  }
+};
+
+// function to translate numbers to words
+function getLevel(value){
+  if(value >= 4) return "High";
+  if(value >=2) return "Medium";
+  return "Low";
+}
+
+// function to generateSummary data within table
+function generateSummary(optionData) {
+  let summary = [];
+  summary.push(`${getLevel(optionData.importance)} Importance`);
+  summary.push(`${getLevel(optionData.urgency)} Urgency`);
+  summary.push(`${getLevel(optionData.effort)} Effort Required`);
+  summary.push(`${getLevel(optionData.longTerm)} Long Term Benefit`);
+  summary.push(`${getLevel(optionData.stress)} Stress Level`);
+
+  return summary;
+}
+
+// update table details function
+function updateChoiceTable(scoreA, scoreB){
+  // const totalScoreA = scoreA;
+  // const totalScoreB = scoreB;
+  const totalScoreAEl = document.querySelector(".total-score-a");
+  const totalScoreBEl = document.querySelector(".total-score-b");
+
+  totalScoreAEl.textContent = `Total Score: ${scoreA}`;
+  totalScoreBEl.textContent = `Total Score: ${scoreB}`;
+}
+
+// Update recommendation function
+function updateRecommendation() {
+
+  let scoreA = 0;
+  let scoreB = 0;
+
+  // Positive criteria
+  scoreA += options.optionA.importance;
+  scoreA += options.optionA.urgency;
+  scoreA += options.optionA.longTerm;
+
+  scoreB += options.optionB.importance;
+  scoreB += options.optionB.urgency;
+  scoreB += options.optionB.longTerm;
+
+  // Negative criteria (subtract)
+  scoreA -= options.optionA.effort;
+  scoreA -= options.optionA.stress;
+
+  scoreB -= options.optionB.effort;
+  scoreB -= options.optionB.stress;
+
+  updateChoiceTable(scoreA, scoreB);
+
+  if (scoreA > scoreB) {
+    recommendationEl.textContent = rateOptionA.textContent;
+  } else if (scoreB > scoreA) {
+    recommendationEl.textContent = rateOptionB.textContent;
+  } else {
+    recommendationEl.textContent = "Tie";
+  }
+}
+
+
+// Loop through sliders
+sliderCells.forEach(cell => {
+
+  const slider = cell.querySelector("input[type='range']");
+  const valueDisplay = cell.querySelector(".value");
+
+  valueDisplay.textContent = slider.value;
+  updateSliderProgress(slider);
+
+  slider.addEventListener("input", function () {
+
+    valueDisplay.textContent = slider.value;
+    updateSliderProgress(slider);
+
+    const option = slider.dataset.option;
+    const criterion = slider.dataset.criterion;
+    const value = Number(slider.value);
+
+    if (option === "A") {
+      options.optionA[criterion] = value;
+    } else {
+      options.optionB[criterion] = value;
+    }
+
+    updateRecommendation();
+  });
+
+});
 
 /**
  * Section: Contact Us
