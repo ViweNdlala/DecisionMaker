@@ -31,13 +31,13 @@
     width: 100%;
 }
 
-.check-attribute{
+/* .check-attribute{
     display: flex;
     justify-content: flex-start;
     gap: 15px;
     padding-left: 20px;
     max-width: 100%;
-}
+} */
 
 .recommended-choice{
     background: yellow;
@@ -46,4 +46,27 @@
     min-width: 40%;
     max-width: 50%;
     margin-left: 25%;
+}
+
+.summary-a,
+.summary-b{
+    border: 1px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    /* padding-left: 20px; */
+    /* padding-left: 50px; */
+    max-width: 100%;
+}
+
+.summary-a p,
+.summary-b p{
+    border: 1px solid red;
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+    padding-left: 20px;
+    width: 100%;
 }

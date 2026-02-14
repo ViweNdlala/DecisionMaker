@@ -111,9 +111,23 @@ function updateChoiceTable(scoreA, scoreB){
   // const totalScoreB = scoreB;
   const totalScoreAEl = document.querySelector(".total-score-a");
   const totalScoreBEl = document.querySelector(".total-score-b");
+  const summaryAEl = document.querySelector(".summary-a");
+  const summaryBEl = document.querySelector(".summary-b");
 
   totalScoreAEl.textContent = `Total Score: ${scoreA}`;
   totalScoreBEl.textContent = `Total Score: ${scoreB}`;
+
+  // generate summaries
+  const summaryA = generateSummary(options.optionA);
+  const summaryB = generateSummary(options.optionB);
+
+  // Convert array to HTML list
+  summaryAEl.innerHTML = summaryA.map(item => `<p>
+                                                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                                                  ${item}</p>`).join("");
+  summaryBEl.innerHTML = summaryB.map(item => `<p>
+                                                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                                                  ${item}</p>`).join("");
 }
 
 // Update recommendation function
@@ -145,7 +159,8 @@ function updateRecommendation() {
   } else if (scoreB > scoreA) {
     recommendationEl.textContent = rateOptionB.textContent;
   } else {
-    recommendationEl.textContent = "Tie";
+    // recommendationEl.textContent = "Tie";
+    recommendationEl.textContent = "Outsource the decision to someone you trust";
   }
 }
 
