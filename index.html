@@ -96,7 +96,7 @@
             RATE OPTIONS 
         ==================-->
         <div id="rating" class="section">
-            <h2>Rate your Prioties</h2>
+            <h2>Rate your Options</h2>
             
             <div class="decision-table">
                 <!-- Header -->
@@ -108,7 +108,25 @@
 
                 <!-- Row -->
                 <div class="row">
-                    <div class="cell label">Importance</div>
+                    <div class="cell label">
+                        <div class="rating-expand">
+                            <P>Importance</P>
+                            <button class="arrow arrow-down">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                                </svg>
+                            </button>   
+                            <button class="arrow arrow-up">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-528 296-344l-56-56 240-240 240 240-56 56-184-184Z"/>
+                                </svg>
+                            </button>                     
+                        </div>
+                        <div class="rating-description">
+                            How closely does this option align with your values, priorities, and long-term goals?
+                            Consider how much it truly matters in the bigger picture of your life- not just how it feels right now.
+                        </div>
+                    </div>
                     <div class="cell slider-cell">
                         <input type="range" id="range" min="0" max="5" step="1" value="0"
                             data-option="A"
@@ -127,7 +145,26 @@
 
                 <!-- Repeat rows -->
                 <div class="row">
-                    <div class="cell label">Urgency</div>
+                    <div class="cell label">
+                        <div class="rating-expand">
+                            <P>Urgency</P>
+                            <button class="arrow arrow-down" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                                </svg>
+                            </button>   
+                            <button class="arrow arrow-up" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-528 296-344l-56-56 240-240 240 240-56 56-184-184Z"/>
+                                </svg>
+                            </button>                     
+                        </div>
+                        <div class="rating-description">
+                            How time-sensitive is this decision or opportunity?
+                            Think about deadlines, consequences of delay, and whether waiting would significantly reduce its value or create new problems.
+                        </div>
+                    </div>
+
                     <div class="cell slider-cell">
                         <input type="range" id="range"  min="0" max="5" step="1" value="0"
                             data-option="A"
@@ -144,7 +181,26 @@
                 </div>
 
                 <div class="row">
-                    <div class="cell label">Effort Required</div>
+                    <div class="cell label">
+                        <div class="rating-expand">
+                            <P>Effort Required</P>
+                            <button class="arrow arrow-down" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                                </svg>
+                            </button>   
+                            <button class="arrow arrow-up" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-528 296-344l-56-56 240-240 240 240-56 56-184-184Z"/>
+                                </svg>
+                            </button>                     
+                        </div>
+                        <div class="rating-description">
+                            How much sustained effort will this option require from you?
+                            Consider the time commitment, energy demands, preparation, discipline, and resources needed to follow through consistently.
+                        </div>
+                    </div>
+                    
                     <div class="cell slider-cell">
                         <input type="range" id="range"  min="0" max="5" step="1" value="0"
                             data-option="A"
@@ -161,7 +217,25 @@
                 </div>
 
                 <div class="row">
-                    <div class="cell label">Long-Term Benefit</div>
+                    <div class="cell label">
+                        <div class="rating-expand">
+                            <P>Long-Term Benefit</P>
+                            <button class="arrow arrow-down" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                                </svg>
+                            </button>   
+                            <button class="arrow arrow-up" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-528 296-344l-56-56 240-240 240 240-56 56-184-184Z"/>
+                                </svg>
+                            </button>                     
+                        </div>
+                        <div class="rating-description">
+                            How meaningful and valuable will this option be for you in the long run?
+                            Think about future growth, lasting outcomes, opportunities it may open, and whether it will still matter months or years from now.
+                        </div>
+                    </div>
                     <div class="cell slider-cell">
                         <input type="range" id="range"  min="0" max="5" step="1" value="0"
                             data-option="A"
@@ -178,7 +252,25 @@
                 </div>
 
                 <div class="row">
-                    <div class="cell label">Stress Level</div>
+                    <div class="cell label">
+                        <div class="rating-expand">
+                            <P>Stress Level</P>
+                            <button class="arrow arrow-down" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                                </svg>
+                            </button>   
+                            <button class="arrow arrow-up" >
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#475569">
+                                    <path d="M480-528 296-344l-56-56 240-240 240 240-56 56-184-184Z"/>
+                                </svg>
+                            </button>                     
+                        </div>
+                        <div class="rating-description">
+                            How much ongoing emotional pressure or mental strain this option is likely to create for you? 
+                            Think about workload, pressure, conflict, uncertainty, and lifestyle impact.
+                        </div>
+                    </div>
                     <div class="cell slider-cell">
                         <input type="range" id="range"  min="0" max="5" step="1" value="0"
                             data-option="A"
@@ -198,27 +290,27 @@
         </div>
 
         <!-- ======================
-            BEST CHOICE
+            BEST OPTION
         =========================-->
         <div id="choices" class="section">
-            <h2>Your Best Choice</h2>
+            <h2>Your Best Option</h2>
             <div class="choices-table">
                 <div class="choice choice-1">
                     <h3 class="bchoice-1">Option A</h3>
-                    <p class="total-score-a">Total Score: 14</p>
+                    <p class="total-score-a"></p>
                     <div class="summary-a">
-                    </div>
+                </div>
                 </div>
                 <div class="choice choice-2">
                     <h3 class="bchoice-2">Option B</h3>
-                    <p class="total-score-b">Total Score: 14</p>
+                    <p class="total-score-b"></p>
                     <div class="summary-b">
                     </div>
                 </div>
             </div>
 
             <div class="recommended-choice">
-                <p>Recommended choice: <strong id="recommendation">—</strong></p>
+                <p>Recommended choice: <strong id="recommendation"></strong></p>
             </div>
         </div>
             
@@ -259,7 +351,7 @@
     <div id="footer">
         <div class="f-top">
             <div class="f-logo">
-                <h1 id="vn">VN</h1>
+                <h1 id="vn">-VN-</h1>
                 <h1>Viwe Ndlala</h1>
             </div>
         </div>

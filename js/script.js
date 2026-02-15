@@ -47,7 +47,36 @@ function hideSidebar(){
  * Section: Rate your priorities 
  */
 
-// updateSliderProgress: show slider ++++++++++++++++++++++++++++++++++++++++
+// Show and hide rating description
+const ratingSections = document.querySelectorAll(".rating-expand");
+
+ratingSections.forEach(section => {
+  const arrowDown = section.querySelector(".arrow-down");
+  const arrowUp = section.querySelector(".arrow-up");
+  const ratingDescription = section.nextElementSibling;
+
+  // Initial state of arrows
+  arrowUp.style.display = "none";
+  ratingDescription.style.display = "none";
+
+  // Show description
+  arrowDown.addEventListener("click", () => {
+    arrowDown.style.display = "none";
+    arrowUp.style.display = "inline-block";
+    ratingDescription.style.display = "block";
+  });
+
+  // Hide description
+  arrowUp.addEventListener("click", () => {
+    arrowUp.style.display = "none";
+    arrowDown.style.display = "inline-block";
+    ratingDescription.style.display = "none";
+  });
+
+});
+
+
+// updateSliderProgress: show slider track color
 function updateSliderProgress(slider){
   let min = slider.min;
   let max= slider.max;
@@ -123,10 +152,10 @@ function updateChoiceTable(scoreA, scoreB){
 
   // Convert array to HTML list
   summaryAEl.innerHTML = summaryA.map(item => `<p>
-                                                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                                                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e2c20cfb"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
                                                   ${item}</p>`).join("");
   summaryBEl.innerHTML = summaryB.map(item => `<p>
-                                                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                                                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e2c20cfb""><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
                                                   ${item}</p>`).join("");
 }
 
@@ -160,7 +189,7 @@ function updateRecommendation() {
     recommendationEl.textContent = rateOptionB.textContent;
   } else {
     // recommendationEl.textContent = "Tie";
-    recommendationEl.textContent = "Outsource the decision to someone you trust";
+    recommendationEl.textContent = "Ask someone you trust";
   }
 }
 

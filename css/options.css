@@ -1,12 +1,15 @@
 /*============================
     COMPARE YOUR OPTIONS
  =============================*/
- #options{
-    /* border: 1px solid rgb(224, 221, 221); */
+#options{
+    /* border: 1px solid rgb(38, 73, 143); */
+    border-top: none;
+    /* border-bottom-left-radius: 40px; */
+    box-shadow: 0 0 30px 0 rgb(38, 73, 143);
+    background: rgb(248, 248, 248);
     display: grid;
     grid-template-columns: auto;
     gap: 20px;
-    /* min-height: 60vh; */
  }
 
  .main-options{
@@ -21,7 +24,7 @@
  }
 
  .option{ 
-    border: 1px solid rgb(228, 223, 223);
+    border: 2px solid rgb(82, 103, 160);
     border-radius: 5px;
     text-align: center;
     padding: 15px;
@@ -29,6 +32,7 @@
     display: grid;
     grid-template-columns: auto;
     gap: 10px;
+    color: rgb(21, 67, 110);
  }
 
  .option label{
@@ -40,4 +44,5 @@
     width: 100%;
     padding: 20px;
     /* height: 70px; */
+    outline: none;
  }
