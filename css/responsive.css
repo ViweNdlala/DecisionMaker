@@ -13,6 +13,11 @@
     display: none;
   }
 
+  .hero-content h1,
+  .hero-content p{
+    margin-bottom: 50px;
+  }
+
   /* COMPARE OPTIONS */
   .main-options{
     display: grid;
