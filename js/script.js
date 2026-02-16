@@ -2,7 +2,10 @@
  * JavaScript file for all actions in the desicion app
  */
 
-// NAVIGATION
+
+/**
+ * Section: navigation 
+ */
 function showSidebar(){
     const sidebar = document.querySelector(".sidebar");
     sidebar.style.display = "flex";
@@ -94,8 +97,6 @@ function updateSliderProgress(slider){
 
 const sliderCells = document.querySelectorAll(".slider-cell");
 const recommendationEl = document.querySelector("#recommendation");
-// const rateOptionA = document.querySelector("#rate-option-a");
-// const rateOptionB = document.querySelector("#rate-option-b");
 
 // Store values properly
 let options = {
@@ -136,8 +137,6 @@ function generateSummary(optionData) {
 
 // update table details function
 function updateChoiceTable(scoreA, scoreB){
-  // const totalScoreA = scoreA;
-  // const totalScoreB = scoreB;
   const totalScoreAEl = document.querySelector(".total-score-a");
   const totalScoreBEl = document.querySelector(".total-score-b");
   const summaryAEl = document.querySelector(".summary-a");

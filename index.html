@@ -14,46 +14,47 @@
     <link rel="stylesheet" href="css/hero.css" type="text/css">
     <link rel="stylesheet" href="css/options.css" type="text/css">
     <link rel="stylesheet" href="css/rating.css" type="text/css">
-    <link rel="stylesheet" href="css/choices.css" type="text/css">
+    <link rel="stylesheet" href="css/recommendation.css" type="text/css">
     <link rel="stylesheet" href="css/contact.css" type="text/css">
     <link rel="stylesheet" href="css/footer.css" type="text/css">
 
-    <link rel="stylesheet" href="css/responsive.css">   <!--Must be at the end-->
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
     <!-- ============
      HERO + NAVIGATION 
      ==================-->
+     <!-- NAVIGATION -->
+    <nav id="navigation">
+        <ul>
+            <li><a href="#hero">Decision</a></li>
+            <li class="hideOnMobile"><a href="#options">Options</a></li>
+            <li class="hideOnMobile"><a href="#rating">Rate</a></li>
+            <li class="hideOnMobile"><a href="#choices">Recommendation</a></li>
+            <li class="hideOnMobile"><a href="#contact">Contact Us</a></li>
+            <li class="menu-button" onclick="showSidebar()">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+                </a>
+            </li>
+        </ul>
+
+        <ul class="sidebar">
+            <li class="menu-button" onclick="hideSidebar()">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+                </a>
+            </li>
+            <li><a href="#rating">Rate</a></li>
+            <li><a href="#options">Options</a></li>
+            <li><a href="#choices">Recommendation</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
     <header id="hero">
-        <nav>
-            <ul>
-                <li><a href="#hero">Decision</a></li>
-                <li class="hideOnMobile"><a href="#rating">Rate</a></li>
-                <li class="hideOnMobile"><a href="#options">Options</a></li>
-                <li class="hideOnMobile"><a href="#choices">Choices</a></li>
-                <li class="hideOnMobile"><a href="#contact">Contact Us</a></li>
-                <li class="menu-button" onclick="showSidebar()">
-                    <a href="#">
-                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
-                    </a>
-                </li>
-            </ul>
-
-            <ul class="sidebar">
-                <li class="menu-button" onclick="hideSidebar()">
-                    <a href="#">
-                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" ><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
-                    </a>
-                </li>
-                <li><a href="#hero">Decision</a></li>
-                <li><a href="#rating">Rate</a></li>
-                <li><a href="#options">Options</a></li>
-                <li><a href="#choices">Choices</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-            </ul>
-        </nav>
-
         <div class="hero-content">
             <h1>Stuck between choices?</h1>
             <p>Break decisions down. See them clearly.</p>
@@ -145,7 +146,7 @@
 
                 </div>
 
-                <!-- Repeat rows -->
+                <!-- Other rows -->
                 <div class="row">
                     <div class="cell label">
                         <div class="rating-expand">
@@ -316,7 +317,7 @@
             </div>
 
             <div class="recommended-choice">
-                <p>Recommended choice: <strong id="recommendation"></strong></p>
+                <p>Recommended option: <strong id="recommendation"></strong></p>
             </div>
         </div>
             
@@ -336,6 +337,7 @@
 
             <label for="country">Continent</label>
             <select id="continent" name="continent">
+                <option value="None">Select</option>
                 <option value="Africa">Africa</option>
                 <option value="Australia">Australia</option>
                 <option value="Asia">Asia</option>

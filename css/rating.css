@@ -1,35 +1,31 @@
+/* ====================
+    RATE YOUR OPTIONS */
+
 .decision-table {
-  /* max-width: 900px; */
   max-width: 100%;
   padding-left: 20px;
 }
 
 .header {
-  /* border: 1px solid red; */
   font-weight: 600;
   color: #475569;
 }
 
 .row {
   display: grid;
-  /* grid-template-columns: 220px 1fr 1fr; */
-  /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
   grid-template-columns: 180px 1fr 1fr;
   column-gap: 16px;
-  /* border: 1px solid yellow; */
   align-items: center;
   padding: 14px 0;
   border-bottom: 1px solid rgb(111, 136, 207);
 }
 
 .label, .value {
-  /* border: 1px solid green; */
   font-weight: 600;
   color: #475569;
 }
 
 .cell {
-  /* border: 1px solid red; */
   padding: 0 16px;
 }
 
@@ -39,10 +35,8 @@
 }
 
 .rating-expand{
-  /* border: 1px solid green; */
   display: flex;
   align-items: center;
-  /* gap: 20px; */
 }
 
 .rating-description{
@@ -57,11 +51,11 @@
   background: white;
   cursor: pointer;
 }
-/* ---------- Slider ---------- */
 
+
+/* ---------- Slider ---------- */
 .slider-cell {
   position: relative;
-  /* border: 1px solid red; */
   display: flex;
   align-items: center;
   gap: 5px;

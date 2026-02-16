@@ -1,48 +1,15 @@
 /*============================
-      HERO
+      NAV + HERO
  =============================*/
- #hero{
-  background: url(../assets/field.jpg) no-repeat center / cover;
-  box-shadow: 0 0 30px 0 rgb(126, 136, 126);
-  min-height: 50vh;
-  text-align: center;
-}
-
-.hero-content{
-  /* border: 1px solid black; */
-  padding-top: 60px;
-  text-align: center;
-  align-content: center;
-  /* color: white; */
-}
-.hero-content h1,
-.hero-content p{
-  color: rgb(20, 70, 117);
-  margin-bottom: 20px;
-}
-
-.hero-content button{
-  /* margin-top: 50px; */
-  padding: 10px 50px;
-  cursor: pointer;
-  border-radius: 5px;
-  border: none;
-  background: rgb(21, 67, 110);
-  font-weight: 600;
-  color: white;
-}
-
-.hero-content button:hover{
-  background: rgb(112, 166, 216);
-}
-nav{
+ 
+/* -----------NAV------------- */
+ nav{
   background: rgb(21, 67, 110);
   color: white;
-  box-shadow: 0 0 30px 0 rba(0, 0, 0, 0.1);
-  /* position: fixed;
+  box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.1);
+  position: sticky;
   top: 0;
-  left: 0;
-  right: 0; */
+  z-index: 1000;
 }
 
 nav ul{
@@ -80,7 +47,7 @@ nav li:first-child{
 }
 
 nav li:first-child:hover{
-  background: rbga(0, 0, 0, 0.1);
+  background: rgba(0, 0, 0, 0.1);
 }
 
 .sidebar{
@@ -92,7 +59,6 @@ nav li:first-child:hover{
   background: rgb(130, 145, 160);;
   box-shadow: -10px 0 0 5px rgba(0, 0, 0, 0.1);
   backdrop-filter: blur(5px);
-  /* display: flex; */
   display: none;
   flex-direction: column;
   align-items: flex-start;
@@ -106,4 +72,37 @@ nav li:first-child:hover{
 
 .menu-button{
   display: none;
+}
+
+/* -----------HERO------------- */
+ #hero{
+  background: url(../assets/field.jpg) no-repeat center / cover;
+  box-shadow: 0 0 30px 0 rgb(126, 136, 126);
+  min-height: 50vh;
+  text-align: center;
+}
+
+.hero-content{
+  padding-top: 60px;
+  text-align: center;
+  align-content: center;
+}
+.hero-content h1,
+.hero-content p{
+  color: rgb(20, 70, 117);
+  margin-bottom: 20px;
+}
+
+.hero-content button{
+  padding: 10px 50px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background: rgb(21, 67, 110);
+  font-weight: 600;
+  color: white;
+}
+
+.hero-content button:hover{
+  background: rgb(112, 166, 216);
 }
