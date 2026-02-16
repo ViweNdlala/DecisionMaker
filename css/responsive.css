@@ -1,16 +1,61 @@
 /*============================
  RESPONSIVE DESIGN
  =============================*/
+
+ /* Middle screen devices: Tablets */
 @media (max-width: 800px) {
+
+  /* NAVIGATION */
   .menu-button{
     display: flex;
   }
   .hideOnMobile{
     display: none;
   }
+
+  /* COMPARE OPTIONS */
+  .main-options{
+    /* border: 1px solid red; */
+    display: grid;
+    width: 100%;
+  }
+
+  .main-options p{
+    text-align: center;
+  }
+
+  .option{
+    width: 100%;
+    /* margin-left: 0; */
+  }
+
+  /* RATE YOUR OPTIONS */
+  .row{
+    grid-template-columns: 1fr;
+    row-gap: 15px;
+    padding: 18px 0;
+  }
+
+  .label{
+    margin-bottom: 4px;
+  }
+
+  input[type="range"]{
+    height: 8px;
+  }
+
+  input[type="range"]::-webkit-slider-thumb {
+    height: 18px;
+    width: 18px;
+    box-shadow: 0 0 0 6px #d4d7dd;
+  }
+  
 }
 
+/* Small devices: Smart phone */
 @media (max-width: 400px){
+
+  /* NAVIGATION + HERO */
   .hero-content{
     padding-top: 20px;
     padding-left: 50px;
@@ -18,5 +63,29 @@
   }
   .sidebar{
     width: 100%;
+  }
+
+  /* RATE YOUR OPTIONS */
+  
+
+  /* YOUR BEST OPTION */
+  .summary-a,
+  .summary-b{
+    display: flow-root;
+  }
+
+  .summary-a p,
+  .summary-b p{
+    padding-right: 20px;
+    gap: 5px;
+    padding-left: 0;
+    /* font-size: small; */
+    /* display: flow-root; */
+  }
+
+  /* FOOTER */
+  .icon-connect{
+    display: grid;
+    grid-template-rows: 1fr;
   }
 }
