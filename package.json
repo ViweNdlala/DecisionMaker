@@ -1,0 +1,19 @@
+{
+  "name": "decision-maker",
+  "version": "1.0.0",
+  "description": "A structured web app that helps users make better decisions by rating options across key criteria and calculating a final score.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000",
+    "build": "echo 'No build step required for vanilla HTML'",
+    "lint": "echo 'No linting configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ViweNdlala/DecisionMaker"
+  },
+  "author": "Viwe Ndlala",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
